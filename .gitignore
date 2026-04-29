@@ -1,0 +1,4 @@
+*.ipynb
+*.txt
+_pycache_
+.vscode
